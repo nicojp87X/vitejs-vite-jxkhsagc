@@ -131,7 +131,7 @@ export default function App() {
   const filtradas = transacciones.filter(t => filtro === 'todos' ? true : t.tipo === filtro);
 
   return (
-    <div className="min-h-screen bg-gray-900 text-white p-4 font-sans max-w-md mx-auto">
+    <div className="min-h-screen w-full bg-gray-900 text-white p-4 font-sans">
       {/* HEADER */}
       <header className="flex justify-between items-center mb-6">
         <h1 className="text-xl font-bold text-gray-200">Vibe Finance</h1>
